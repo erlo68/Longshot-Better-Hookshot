@@ -1,0 +1,73 @@
+#:schema https://longshot.magicbean.dev/schemas/mod.schema.json
+id = "erlo68/better-hookshot"
+name = "Better Hookshot"
+version = "0.1.0"
+author = "erlo68"
+license = "GPL-3.0-or-later"
+description = "Grapple wood or any surface that would normally bounce the hook. Adjust Hookshot and Longshot reach separately, or aim up to 200 m with Extreme range."
+sourceCode = "https://github.com/erlo68/Longshot-Better-Hookshot"
+icon = "media/icon.png"
+images = ["media/cover.png", "media/field.png", "media/settings.png"]
+longDescription = "DESCRIPTION.md"
+api = "0.1"
+runtime = "js"
+entry = "src/main.ts"
+permissions = ["state.write", "gfx.particles"]
+multiplayer = "all"
+requires = [
+  "rules.grappleBounces.add", "rules.grappleBounces.add.material", "rules.grappleReach.add",
+  "rules.grappleReach.addExtreme", "rules.remove",
+  "gfx.particles.replace", "settings.get", "settings.changed",
+  "permissions.has", "permissions.changed",
+]
+
+[game]
+ids = ["oot"]
+
+[[settings]]
+id = "anySurface"
+type = "toggle"
+label = "Any Surface"
+scope = "profile"
+default = true
+help = "Latch on any bounce and use the green point and beam. Turn off to use Add wood or keep normal targets."
+
+[[settings]]
+id = "addWood"
+type = "toggle"
+label = "Add wood"
+scope = "profile"
+default = false
+help = "With Any Surface off, both tools also latch on wood. The sight turns green on wood. Normal targets still work."
+
+[[settings]]
+id = "extremeRange"
+type = "toggle"
+label = "Extreme range"
+scope = "profile"
+default = false
+help = "Aim up to 200 m with either tool. Keep this on until impact for long pulls. Turn it off to restore the sliders."
+
+[[settings]]
+id = "hookshotRange"
+type = "slider"
+label = "Hookshot range"
+scope = "profile"
+min = 100
+max = 300
+step = 1
+unit = "%"
+default = 100
+help = "100% keeps the Hookshot's usual range. 200% doubles it and 300% triples it."
+
+[[settings]]
+id = "longshotRange"
+type = "slider"
+label = "Longshot range"
+scope = "profile"
+min = 100
+max = 300
+step = 1
+unit = "%"
+default = 100
+help = "100% keeps the Longshot's usual range. 200% doubles it and 300% triples it."

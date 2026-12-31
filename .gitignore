@@ -1,0 +1,4 @@
+/mod/types/
+node_modules/
+*.lsmod
+/dist/
