@@ -2,7 +2,7 @@
 
 # Better Hookshot
 
-Cross a ravine with the Longshot, grab a wooden fence, or keep the usual targets and give the Hookshot a little more reach. Better Hookshot lets you choose where each shot can stick and how far each tool can travel in *Ocarina of Time*.
+Cross a ravine with the Longshot, grab a wooden fence, or keep the usual targets and give the Hookshot a little more reach. Better Hookshot lets you choose where each shot can stick and how far each tool can travel.
 
 [![A grapple pulls Link across a ravine toward a tree at night](mod/media/cover.png)](mod/media/cover.png)
 
@@ -26,7 +26,7 @@ Use the game's usual aim and fire controls. You still need to obtain each tool i
 
 **Any Surface** starts on and takes priority. **Add wood** starts off. It uses the material the game detects on contact, so a wooden-looking object can still count as something else.
 
-A green point and beam help you aim. The game checks contact again when the hook arrives. Moving targets, invisible barriers and unloaded collision can still stop a pull. After changing a setting, lower the tool and aim again to refresh the sight.
+A green point and beam help you aim. The game checks contact again when the hook arrives. Moving targets, invisible barriers and unloaded collision can still stop a pull.
 
 ## Choose your reach
 
